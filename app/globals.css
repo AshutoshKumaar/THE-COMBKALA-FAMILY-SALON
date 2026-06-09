@@ -1,0 +1,48 @@
+@import url("https://api.fontshare.com/v2/css?f[]=clash-display@600,700&f[]=satoshi@400,500,700,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #0a0a0a;
+}
+
+body {
+  margin: 0;
+  font-family: "Satoshi", system-ui, sans-serif;
+  background: #0a0a0a;
+  color: #ffffff;
+  text-rendering: geometricPrecision;
+}
+
+::selection {
+  background: rgba(212, 175, 55, 0.35);
+  color: #ffffff;
+}
+
+@layer components {
+  .field {
+    @apply w-full rounded-2xl border border-white/10 bg-white/[0.065] px-5 py-4 text-base text-white outline-none backdrop-blur-xl transition placeholder:text-white/[0.36] focus:border-gold/70 focus:bg-white/[0.09];
+  }
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  opacity: 0.8;
+}
+
+option {
+  background: #0a0a0a;
+  color: #ffffff;
+}
